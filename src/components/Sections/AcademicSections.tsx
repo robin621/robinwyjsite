@@ -59,6 +59,10 @@ const workingPapers: AcademicItem[] = [
     description: '',
     coauthors: [{name: 'Xiaobo Lü', href: 'https://www.xiaobolu.com/'}],
   },
+  {
+    title: 'Tax Base at Risk: Revenue Shocks and Business Subsidies in China',
+    description: '',
+  },
 ];
 
 const workInProgress: AcademicItem[] = [
